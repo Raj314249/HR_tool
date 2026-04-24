@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><title>High Score Alert</title></head>
+<body style="font-family: Arial, sans-serif; color: #333; max-width: 600px; margin: 0 auto;">
+  <h2 style="color: #16a34a;">🎯 High-Score Candidate Alert</h2>
+  <p>A candidate has scored above your threshold for <strong>{{ position_title }}</strong>.</p>
+  <div style="background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px; margin: 16px 0;">
+    <p style="margin: 0;"><strong>Candidate:</strong> {{ candidate_name }}</p>
+    <p style="margin: 8px 0 0;"><strong>Score:</strong> {{ score }} / 100</p>
+    <p style="margin: 8px 0 0;"><strong>Skills Matched:</strong> {{ skills_matched | join(", ") }}</p>
+  </div>
+  <p><a href="{{ dashboard_url }}/candidates/{{ candidate_id }}" style="background:#16a34a;color:#fff;padding:10px 20px;border-radius:6px;text-decoration:none;">View Candidate</a></p>
+</body>
+</html>

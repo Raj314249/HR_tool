@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><title>Weekly Digest</title></head>
+<body style="font-family: Arial, sans-serif; color: #333; max-width: 700px; margin: 0 auto;">
+  <h2 style="color: #7c3aed;">📋 Weekly Hiring Digest</h2>
+  <p>Here are the top candidates across your open positions this week.</p>
+  {% for position in positions %}
+  <h3 style="color:#4f46e5; border-bottom: 2px solid #e5e7eb; padding-bottom: 4px;">{{ position.title }}</h3>
+  <table width="100%" cellpadding="8" cellspacing="0" style="border-collapse: collapse; margin-bottom: 20px;">
+    <thead>
+      <tr style="background:#f3f4f6;">
+        <th align="left">#</th><th align="left">Name</th><th align="left">Score</th><th align="left">Stage</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for c in position.top_candidates %}
+      <tr style="border-bottom: 1px solid #e5e7eb;">
+        <td>{{ loop.index }}</td>
+        <td>{{ c.name }}</td>
+        <td><strong>{{ c.score }}</strong></td>
+        <td>{{ c.stage }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% endfor %}
+</body>
+</html>

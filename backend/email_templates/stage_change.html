@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><title>Stage Change Notification</title></head>
+<body style="font-family: Arial, sans-serif; color: #333; max-width: 600px; margin: 0 auto;">
+  <h2 style="color: #2563eb;">Application Status Update</h2>
+  <p>Dear <strong>{{ candidate_name }}</strong>,</p>
+  <p>Your application for <strong>{{ position_title }}</strong> has been updated.</p>
+  <div style="background: #f0f9ff; border-left: 4px solid #2563eb; padding: 16px; margin: 16px 0;">
+    <p style="margin: 0;"><strong>New Stage:</strong> {{ stage }}</p>
+    {% if notes %}<p style="margin: 8px 0 0;"><strong>Notes:</strong> {{ notes }}</p>{% endif %}
+  </div>
+  <p>We will be in touch with next steps.</p>
+  <p>Best regards,<br><strong>{{ company_name }} HR Team</strong></p>
+</body>
+</html>
